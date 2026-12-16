@@ -73,7 +73,11 @@ $("#place-order")?.addEventListener("submit",async e=>{
   localStorage.removeItem("meaBuyNow");if(!isBuyNow)localStorage.removeItem("moshimBag");
   note("#order-note","Order placed successfully. Your order ID is "+id+". You can track it in My Account.");
   b.textContent="ORDER PLACED ✓";b.disabled=true;
- }catch(err){note("#order-note",err.message||"Order could not be placed. Please check your connection and try again.");b.textContent="PLACE COD ORDER ↗";b.disabled=false;submitting=false}
+  f.querySelectorAll("input,textarea").forEach(el=>el.disabled=true);
+ }catch(err){
+  note("#order-note",err.message||"Order could not be placed. Please check your connection and try again.");
+  b.textContent="PLACE COD ORDER ↗";b.disabled=false;submitting=false;
+ }
 });
 if(window.MEACLOUD?.onCustomerChange)MEACLOUD.onCustomerChange(user=>{if(user)showCustomer(user)});
 prepare().catch(err=>{console.error(err);note("#checkout-auth-note","Checkout could not load. Please refresh the page.")});
