@@ -13,14 +13,14 @@
  const setTone=()=>{
   const y=window.scrollY||0;header.classList.toggle('is-floating',y>55);header.classList.toggle('is-scrolled',y>55);
   let tone='dark';
-  if(y<80){tone='dark'}else{
+  if(y<80){tone='mid'}else{
    const x=Math.min(window.innerWidth-2,Math.max(2,Math.round(window.innerWidth*.5)));
    const sample=document.elementFromPoint(x,Math.min(window.innerHeight-2,header.getBoundingClientRect().bottom+12));
    const section=sample&&sample.closest('section,main,footer,body');
    if(section){const cls=section.classList||{contains:()=>false};
     if(cls.contains('story-dark')||cls.contains('new-wave-section')||cls.contains('mea-hero')||cls.contains('category-showcase'))tone='dark';
     else if(cls.contains('editorial-white')||cls.contains('collectibles-section')||cls.contains('mea-intro')||cls.contains('product-detail-page')||cls.contains('mea-footer'))tone='light';
-    else {const c=getComputedStyle(section).backgroundColor;const m=c.match(/[\\d.]+/g);if(m&&m.length>=3){const lum=(.2126*+m[0]+.7152*+m[1]+.0722*+m[2]);tone=lum>155?'light':lum<75?'dark':'mid'}}
+    else {const c=getComputedStyle(section).backgroundColor;const m=c.match(/[\d.]+/g);if(m&&m.length>=3){const lum=(.2126*+m[0]+.7152*+m[1]+.0722*+m[2]);tone=lum>155?'light':lum<75?'dark':'mid'}}
    }
   }
   header.classList.remove('nav-tone-dark','nav-tone-light','nav-tone-mid');header.classList.add('nav-tone-'+tone);
