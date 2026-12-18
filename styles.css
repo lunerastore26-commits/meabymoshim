@@ -1063,3 +1063,9 @@ body.product-detail-page-body .detail-lightbox-count{bottom:17px}
  .mea-editorial .site-header.mea-header .bag-toggle:after{content:"";position:absolute;left:8px;top:3px;width:8px;height:9px;border:2px solid currentColor;border-bottom:0;border-radius:8px 8px 0 0}
  .mea-editorial .site-header.mea-header .bag-toggle #bag-count{position:absolute;right:-5px;top:-3px;display:grid!important;place-items:center;width:14px;height:14px;border-radius:50%;background:#17352b!important;color:#fff!important;font:600 8px Arial!important;margin:0!important}
 }
+
+/* MEA by Moshim wordmark lockup */
+.mea-editorial .mea-wordmark{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:2px!important;line-height:1!important;text-decoration:none!important;white-space:nowrap!important;padding:0!important;letter-spacing:0!important}
+.mea-editorial .mea-wordmark .mea-wordmark-main{font:800 36px/.82 var(--mea-sans,Manrope,sans-serif)!important;letter-spacing:-.105em!important;display:block!important}
+.mea-editorial .mea-wordmark .mea-wordmark-sub{font:600 7px/1.1 var(--mea-sans,Manrope,sans-serif)!important;letter-spacing:.28em!important;margin:3px 0 0 2px!important;display:block!important}
+@media(max-width:700px){.mea-editorial .mea-wordmark .mea-wordmark-main{font-size:29px!important}.mea-editorial .mea-wordmark .mea-wordmark-sub{font-size:6px!important;letter-spacing:.25em!important}}
