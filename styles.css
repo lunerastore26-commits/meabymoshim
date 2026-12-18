@@ -1049,3 +1049,17 @@ body.product-detail-page-body .detail-lightbox-count{bottom:17px}
  .mea-editorial .site-header.mea-header .desktop-nav[data-open="yes"] a{color:#080808!important}
 }
 @media(prefers-reduced-motion:reduce){.mea-editorial .site-header.mea-header{transition:none!important}}
+
+/* Compact mobile utility icons to match the approved MEA header reference */
+@media(max-width:700px){
+ .mea-editorial .site-header.mea-header a.header-text-link[href="account.html"]{display:inline-block!important;position:relative!important;width:23px!important;height:27px!important;overflow:hidden!important;font-size:0!important;flex:0 0 23px!important}
+ .mea-editorial .site-header.mea-header a.header-text-link[href="account.html"]:before{content:"";position:absolute;left:8px;top:2px;width:8px;height:8px;border-radius:50%;background:currentColor}
+ .mea-editorial .site-header.mea-header a.header-text-link[href="account.html"]:after{content:"";position:absolute;left:3px;bottom:2px;width:18px;height:11px;border-radius:11px 11px 2px 2px;background:currentColor}
+ .mea-editorial .site-header.mea-header .search-toggle{width:24px!important;height:28px!important;font-size:0!important;position:relative!important}
+ .mea-editorial .site-header.mea-header .search-toggle:before{content:"";position:absolute;width:12px;height:12px;border:2px solid currentColor;border-radius:50%;left:3px;top:3px}
+ .mea-editorial .site-header.mea-header .search-toggle:after{content:"";position:absolute;width:8px;height:2px;background:currentColor;transform:rotate(48deg);left:15px;top:17px}
+ .mea-editorial .site-header.mea-header .bag-toggle{width:25px!important;height:28px!important;font-size:0!important;position:relative!important}
+ .mea-editorial .site-header.mea-header .bag-toggle:before{content:"";position:absolute;left:4px;top:9px;width:16px;height:14px;border:2px solid currentColor;border-radius:2px}
+ .mea-editorial .site-header.mea-header .bag-toggle:after{content:"";position:absolute;left:8px;top:3px;width:8px;height:9px;border:2px solid currentColor;border-bottom:0;border-radius:8px 8px 0 0}
+ .mea-editorial .site-header.mea-header .bag-toggle #bag-count{position:absolute;right:-5px;top:-3px;display:grid!important;place-items:center;width:14px;height:14px;border-radius:50%;background:#17352b!important;color:#fff!important;font:600 8px Arial!important;margin:0!important}
+}
